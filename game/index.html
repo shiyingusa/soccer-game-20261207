@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor Lights Cup — Azure Rovers vs Ember Strikers</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23fdfdfd'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23222'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #101820;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  canvas {
+    width: min(100vw, calc(100vh * 1.5625));
+    height: min(100vh, calc(100vw / 1.5625));
+    display: block;
+    background: #379347;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1000" height="640"></canvas>
+<script src="src/config.js"></script>
+<script src="src/input.js"></script>
+<script src="src/physics.js"></script>
+<script src="src/teams.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/brain.js"></script>
+<script src="src/render.js"></script>
+<script src="src/match.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
